@@ -1,3 +1,9 @@
+## User-selected solution images — 2026-11-04
+- User requested generated artwork for all three solutions, rejected initial tactile images and first nine alternatives, then supplied two style references. Generated nine reference-led variants; user selected exact attached P6 for platforms, A4 for automations and M5 for applications.
+- Selected masters preserved unchanged under assets/solutions/; full 3:2 responsive 480/800/1200px WebP with lazy loading, reserved dimensions, descriptive French alt text and visible generated-example disclosure. Three 800px files total 116334 bytes. Source renderer and builder retain selections on future admin saves.
+- Validation: 320/390/768/1440/1900px, all selected artwork loads, full framing, no page or heading overflow; all twelve service features retained. Three contact preselection links passed. Exact attachment hashes, nine HTTP resources, dimensions, Python compilation and git diff whitespace checks passed. Browser console contains no errors. Evidence: qa-solution-images/. Detector ran once in degraded regex mode with no findings; stale unrelated comp metadata unchanged. No server restart required: solution renderer imports on first admin save, and this server session has no admin saves.
+- Exact prompts, source paths, SHA-256 and export sizes: SOLUTION-EDITORIAL-ASSETS.json. All nine second-round masters and preview WebP retained under assets/solutions/options/ with SOLUTION-IMAGE-OPTIONS-R2.json. Initial alternatives retained as rejected provenance. No comparison page needed after user supplied selection.
+
 # State
 
 ## Production deployed — 2026-11-04

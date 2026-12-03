@@ -17,3 +17,7 @@ __pycache__/
 /assets/magic-about/*.png
 /assets/services/*.png
 /assets/service-icons/originals/
+
+/assets/solutions/*.png
+
+/assets/solutions/options/*.png

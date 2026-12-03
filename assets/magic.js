@@ -13,8 +13,46 @@
 
   const header=document.querySelector('.site-header');
   const hero=document.querySelector('.hero');
+  const brandMark=header.querySelector('.brand-mark');
+  if(brandMark && hero.matches('.hero--impact')){
+    const colorTargets=[brandMark,nav];
+    const syncHeaderColors=()=>{
+      const heroBottom=hero.getBoundingClientRect().bottom;
+      const bounds=colorTargets.map(target=>target.getBoundingClientRect());
+      colorTargets.forEach((target,index)=>{
+        const {top,height}=bounds[index];
+        const edge=Math.max(0,Math.min(height,heroBottom-top))+'px';
+        if(target.style.getPropertyValue('--hero-edge')!==edge)target.style.setProperty('--hero-edge',edge);
+      });
+    };
+    window.addEventListener('scroll',syncHeaderColors,{passive:true});
+    window.addEventListener('resize',syncHeaderColors);
+    if('ResizeObserver' in window)new ResizeObserver(syncHeaderColors).observe(hero);
+    syncHeaderColors();
+  }
   const wall=document.querySelector('.campaign-wall');
   const control=document.querySelector('.motion-control');
+  const setTrackSpeed=(track,speed)=>{
+    track.getAnimations().forEach(animation=>animation.updatePlaybackRate(speed));
+  };
+  wall.querySelectorAll('.wall-stage').forEach(stage=>{
+    const tracks=stage.querySelectorAll('.wall-track');
+    const hoverSpeed=0.4;
+    let hovered=false;
+    stage.addEventListener('pointerenter',event=>{
+      if(event.pointerType==='touch')return;
+      hovered=true;
+      tracks.forEach(track=>setTrackSpeed(track,hoverSpeed));
+    });
+    stage.addEventListener('pointerleave',event=>{
+      if(event.pointerType==='touch')return;
+      hovered=false;
+      tracks.forEach(track=>setTrackSpeed(track,1));
+    });
+    stage.addEventListener('animationstart',event=>{
+      if(hovered && event.target.matches('.wall-track'))setTrackSpeed(event.target,hoverSpeed);
+    });
+  });
   let explicitlyPaused=false;
   try {explicitlyPaused=sessionStorage.getItem('magic-motion-paused')==='true';} catch {}
   const syncMotion=()=>{wall.classList.toggle('is-paused',explicitlyPaused);control.setAttribute('aria-pressed',String(explicitlyPaused));control.setAttribute('aria-label',explicitlyPaused?'Reprendre le mouvement':'Mettre le mouvement en pause');control.querySelector('use').setAttribute('href',explicitlyPaused?'/assets/magic-icons.svg#magic-play-solid':'/assets/magic-icons.svg#magic-pause');};

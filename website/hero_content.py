@@ -7,6 +7,16 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / 'website' / 'content' / 'hero.json'
+BRAND_MARKS = {
+    'd’art': 'dart',
+}
+BRAND_WORDMARKS = {
+    'luxor': ('luxor', 'webp', 334, 96),
+    'capicare+': ('capicare', 'webp', 330, 90),
+    'touzi': ('touzi', 'svg', 410, 158),
+    'dija': ('dija', 'webp', 348, 184),
+    'hamdi khalil': ('hamdi-horizontal', 'webp', 480, 122),
+}
 DEFAULT = {'lanes': [
     [{'image': 'hero/' + key, 'label': key.upper()} for key in
      ['miro', 'pogo', 'forma', 'tempo', 'bloom']],
@@ -100,8 +110,19 @@ def render_lanes(mobile=False):
                        'sizes="(min-width:1650px) 244px, (min-width:1280px) 182px, 200px" '
                        f'width="{asset["width"]}" height="{asset["height"]}" '
                        'alt="" loading="eager" decoding="async">')
+            label = item['label']
+            brand_key = label.casefold().replace("'", '’')
+            mark = BRAND_MARKS.get(brand_key)
+            logo = f'<img src="/assets/hero-marks/{mark}.webp" width="24" height="24" alt="">' if mark else ''
+            brand = f'<div class="wall-brand">{logo}<span>{escape(label)}</span></div>' if label else ''
+            if brand_key in BRAND_WORDMARKS:
+                name, extension, width, height = BRAND_WORDMARKS[brand_key]
+                brand = (f'<div class="wall-brand wall-brand--{name}">'
+                         f'<img src="/assets/hero-marks/{name}-wordmark.{extension}" '
+                         f'width="{width}" height="{height}" alt="{escape(label, quote=True)}">'
+                         '</div>')
             ratio = asset['width'] / asset['height']
-            tiles.append(f'<div class="wall-tile" style="--art-ratio:{ratio:.7f}">{picture}<span>{escape(item["label"])}</span></div>')
+            tiles.append(f'<div class="wall-tile" style="--art-ratio:{ratio:.7f}">{picture}{brand}</div>')
         group = ''.join(tiles)
         duration = len(items) * repeats * (156 / 28 if mobile else 12)
         lanes.append(f'<div class="wall-lane lane-{index}"><div class="wall-track" style="animation-duration:{duration}s">'

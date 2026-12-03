@@ -2,64 +2,56 @@
   "lanes": [
     [
       {
-        "image": "hero/miro",
-        "label": "MIRO"
+        "image": "hero/luxor-unbranded",
+        "label": "Luxor"
       },
       {
-        "image": "hero/pogo",
-        "label": "POGO"
+        "image": "hero/capicare",
+        "label": "CAPICARE+"
       },
       {
-        "image": "hero/forma",
-        "label": "FORMA"
+        "image": "hero/touzi-wrapper-comes-alive-orange",
+        "label": "TOUZI"
       },
       {
-        "image": "hero/tempo",
-        "label": "TEMPO"
+        "image": "hero/dart-box",
+        "label": "DIJA"
       },
       {
-        "image": "hero/bloom",
-        "label": "BLOOM"
+        "image": "hero/hamdi-khalil-cutlery",
+        "label": "Hamdi Khalil"
       }
     ],
     [
       {
-        "image": "hero/rive",
-        "label": "RIVE"
+        "image": "hero/dija",
+        "label": "DIJA"
       },
       {
-        "image": "hero/onda",
-        "label": "ONDA"
+        "image": "hero/touzi-closeup",
+        "label": "TOUZI"
       },
       {
-        "image": "hero/kova",
-        "label": "KOVA"
+        "image": "hero/luxor-ferry-arrival-unbranded",
+        "label": "Luxor"
       },
       {
-        "image": "hero/tera",
-        "label": "TERA"
-      },
-      {
-        "image": "hero/orbit",
-        "label": "ORBIT"
+        "image": "hero/capicare-clouds",
+        "label": "CAPICARE+"
       }
     ],
     [
       {
-        "image": "hero/luma",
-        "label": "LUMA"
+        "image": "hero/touzi-three-bars-orange-air",
+        "label": "TOUZI"
       },
       {
-        "image": "hero/nori",
-        "label": "NORI"
+        "image": "hero/hamdi-khalil",
+        "label": "Hamdi Khalil"
       },
       {
-        "image": "hero/folio",
-        "label": "FOLIO"
-      },
-      {
-        "image": "hero/vela",
-        "label": "VELA"
+        "image": "hero/luxor-desert-crossing-unbranded",
+        "label": "Luxor"
       }
     ]
   ]

@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-04",
+  "generator": "built-in image_gen",
+  "status": "User-selected exact attachments integrated",
+  "assets": [
+    {
+      "code": "P6",
+      "group": "plateformes",
+      "title": "L’espace partenaire",
+      "idea": "Un portail partagé où calendrier, échanges et ressources restent connectés.",
+      "reference": "C:/Users/oubay/AppData/Local/Temp/codex-clipboard-31a205e1-4ab1-4d2e-9335-ffd809ac15b9.png",
+      "prompt": "Use the attached image strictly as STYLE AND FINISH REFERENCE, not as final artwork to copy. Generate ONE NEW polished landscape 3:2 illustration, 1536x1024, for a creative agency solutions section. Match its bold forest/ivory interfaces, oversized modern sans typography, confident cobalt #1027EE and acid-lime #D8F36A, warm apricot accents, softly tactile premium depth, clean silhouettes and excellent legibility. All main elements inside image. No watermark, no new Magic logo, no real logos or fabricated web addresses. French text must be short and correct. No photo of people in rooms, no architectural miniature, no physical office desk, no infographic poster, no arbitrary KPI numbers. Reference 1 is a bold agency workspace. New concept P6: refined custom partner portal as one beautifully designed large browser window on pale ivory studio-like ground, cobalt broad graphic band behind it, restrained lime arc in one corner. Forest sidebar, ivory content. Large exact heading 'Un espace pour avancer.' Dominant large weekly collaboration calendar on left with only three broad pastel appointment bars, exact concise words 'Lundi', 'Mercredi', 'Vendredi' along top. At right a generous shared resource tile showing a striking cobalt/apricot printed brand-art thumbnail, exact title 'Ressources'. One overlapping forest message panel near lower right with two profile avatars and exact short text 'On avance ensemble.' Real crafted digital product UI, not a physical device. Maintain reference's strong scale, confident color, rounded ivory surfaces and refined depth, avoiding excessive tiny text and generic analytics.",
+      "source": "C:/Users/oubay/AppData/Local/Temp/codex-clipboard-8a674d53-2259-4733-8c64-d848018c827e.png",
+      "master": "assets/solutions/plateformes-p6.png",
+      "selected": true,
+      "width": 1536,
+      "height": 1024,
+      "preview": "assets/solutions/options/p6-800.webp",
+      "id": "plateformes",
+      "sha256": "3132b39c24eb45e6d762408880148cb0d3c4a0c758a15b1040e5ea4cc149a32e",
+      "responsive": [
+        {
+          "path": "assets/solutions/plateformes-p6-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 19078
+        },
+        {
+          "path": "assets/solutions/plateformes-p6-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 36168
+        },
+        {
+          "path": "assets/solutions/plateformes-p6-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 59512
+        }
+      ]
+    },
+    {
+      "code": "A4",
+      "group": "automatisations",
+      "title": "Le scénario connecté",
+      "idea": "Un éditeur de scénario relie formulaire, fiche et notification, avec le parcours visible.",
+      "reference": "C:/Users/oubay/AppData/Local/Temp/codex-clipboard-31a205e1-4ab1-4d2e-9335-ffd809ac15b9.png",
+      "prompt": "Use the attached image strictly as STYLE AND FINISH REFERENCE, not as final artwork to copy. Generate ONE NEW polished landscape 3:2 illustration, 1536x1024, for a creative agency solutions section. Match its bold forest/ivory interfaces, oversized modern sans typography, confident cobalt #1027EE and acid-lime #D8F36A, warm apricot accents, softly tactile premium depth, clean silhouettes and excellent legibility. All main elements inside image. No watermark, no new Magic logo, no real logos or fabricated web addresses. French text must be short and correct. No photo of people in rooms, no architectural miniature, no physical office desk, no infographic poster, no arbitrary KPI numbers. Reference 1 supplies premium browser product-art look. New concept A4: sophisticated low-code automation builder in a large ivory browser workspace on cobalt ground, forest navigation, acid-lime highlights and light apricot UI accents. Large exact heading 'La suite s’enchaîne.' Main area shows a clear HORIZONTAL connected automation scenario: one beautiful ivory FORM card with a forest envelope icon and exact label 'Demande reçue', linked by a precise curved green connector to a forest record card with ivory document icon and exact label 'Fiche créée', then branching neatly to an apricot notification card and a lime calendar card labelled 'Équipe informée' and 'Relance prévue'. Small forest top-right pill with lime dot and exact word 'Actif'. This must look like a polished real automation editor UI designed by an exceptional studio, not a poster or physical sculptures. One small floating completion notification below, exact text 'Tout suit son cours'. Intentional large scale, restrained icons, sparse correct text.",
+      "source": "C:/Users/oubay/AppData/Local/Temp/codex-clipboard-0b680396-6fe2-4b7c-898e-e9582af335e5.png",
+      "master": "assets/solutions/automatisations-a4.png",
+      "selected": true,
+      "width": 1536,
+      "height": 1024,
+      "preview": "assets/solutions/options/a4-800.webp",
+      "id": "automatisations",
+      "sha256": "8762ed534cec3171aac6f29f33c6fa51e7424766785a51af3cfd3e65abe900f7",
+      "responsive": [
+        {
+          "path": "assets/solutions/automatisations-a4-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16502
+        },
+        {
+          "path": "assets/solutions/automatisations-a4-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 31818
+        },
+        {
+          "path": "assets/solutions/automatisations-a4-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 51500
+        }
+      ]
+    },
+    {
+      "code": "M5",
+      "group": "applications",
+      "title": "La commande mobile",
+      "idea": "Une application de commande : une offre claire et un panier facile à consulter.",
+      "reference": "C:/Users/oubay/AppData/Local/Temp/codex-clipboard-348d4125-7d62-4849-bb66-62527497ab76.png",
+      "prompt": "Use the attached image strictly as STYLE AND FINISH REFERENCE, not as final artwork to copy. Generate ONE NEW polished landscape 3:2 illustration, 1536x1024, for a creative agency solutions section. Match its bold forest/ivory interfaces, oversized modern sans typography, confident cobalt #1027EE and acid-lime #D8F36A, warm apricot accents, softly tactile premium depth, clean silhouettes and excellent legibility. All main elements inside image. No watermark, no new Magic logo, no real logos or fabricated web addresses. French text must be short and correct. No photo of people in rooms, no architectural miniature, no physical office desk, no infographic poster, no arbitrary KPI numbers. Reference 2 supplies premium floating phone campaign craft, forest screen and lime/cobalt tension. New concept M5: one very large full smartphone leaning counterclockwise, centered right-of-middle on saturated cobalt seamless background. Forest-green screen with large exact ivory heading 'À emporter.' A beautiful simple FOOD ORDERING APP showing one large hero thumbnail of a fresh art-directed sandwich on warm ivory, two compact product choices below, tiny lime selection markers, bottom ivory button with exact label 'Voir mon panier'. No prices or random metrics. One broad acid-lime folded paper sweep crosses diagonally behind the device, small apricot satin sphere left foreground, natural premium shadow, subtly tactile paper and impeccable metal/glass materials. Keep entire smartphone inside frame, screen clear, rich reference-level typography, bold intentional composition. No booking calendar, no sports imagery, no arches or plinth, no actual hands, no real restaurant branding.",
+      "source": "C:/Users/oubay/AppData/Local/Temp/codex-clipboard-7fb6f01f-4c7b-4f32-a2b9-847639dcab7d.png",
+      "master": "assets/solutions/applications-m5.png",
+      "selected": true,
+      "width": 1536,
+      "height": 1024,
+      "preview": "assets/solutions/options/m5-800.webp",
+      "id": "applications",
+      "sha256": "2cf68ed3594ee9fee101c80d94efd2b8b49c308094989f2fdd7387563783de7e",
+      "responsive": [
+        {
+          "path": "assets/solutions/applications-m5-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 23932
+        },
+        {
+          "path": "assets/solutions/applications-m5-800.webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 48348
+        },
+        {
+          "path": "assets/solutions/applications-m5-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 83364
+        }
+      ]
+    }
+  ]
+}

@@ -78,7 +78,15 @@
     }
   ],
   "generatedDate": "2026-11-03",
-  "selectedConceptId": "sortir-du-cadre",
-  "notes": "Five generated illustrative concepts, not actual staff/client/project evidence. Main website remains unchanged until image choice. Exact prompts retained per concept.",
-  "selectedConceptName": "Sortir du cadre"
+  "image": {
+    "width": 1024,
+    "height": 1024,
+    "alt": "Une femme en costume violet franchit un grand cadre vert, un tapis de yoga vert citron sous le bras.",
+    "responsiveAssets": {
+      "480": "/assets/magic-about/sortir-du-cadre-violet-480.webp",
+      "900": "/assets/magic-about/sortir-du-cadre-violet-900.webp",
+      "1024": "/assets/magic-about/sortir-du-cadre-violet-1024.webp"
+    }
+  },
+  "notes": "The live section uses the supplied replacement image. The five original concepts and their prompts are retained for reference."
 }
