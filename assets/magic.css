@@ -183,6 +183,7 @@
 .partner-logo-group[aria-hidden=true]{display:none}
 .partner-logo{display:flex;align-items:center;justify-content:center;min-width:0;height:82px}
 .partner-logo img{width:154px;max-width:100%;height:68px;object-fit:contain;filter:grayscale(1) contrast(1.3);mix-blend-mode:multiply}
+.partner-logo--monochrome img{filter:brightness(0) invert(.12)}
 .partner-logo--tall img{width:94px;height:76px}
 .partner-logo[data-partner=pharmacie-centrale-tunisie] img{width:120px;height:82px}
 .partner-logo[data-partner=spauz] img{height:auto;clip-path:inset(3.5% 2%)}

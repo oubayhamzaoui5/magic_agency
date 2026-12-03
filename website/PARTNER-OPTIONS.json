@@ -20,6 +20,14 @@
       "height": 71
     },
     {
+      "id": "hamdi-khalil",
+      "name": "Hamdi Khalil",
+      "ribbonAsset": "/assets/hero-marks/hamdi-horizontal-wordmark.webp",
+      "width": 480,
+      "height": 122,
+      "monochrome": true
+    },
+    {
       "id": "pharmacie-centrale-tunisie",
       "name": "La Pharmacie Centrale de Tunisie",
       "asset": "/assets/partners/clean/pharmacie-centrale-tunisie.png",
@@ -34,6 +42,14 @@
       "ribbonAsset": "/assets/partners/ribbons/soquibat.webp",
       "width": 294,
       "height": 66
+    },
+    {
+      "id": "luxor",
+      "name": "Luxor",
+      "ribbonAsset": "/assets/hero-marks/luxor-wordmark.webp",
+      "width": 334,
+      "height": 96,
+      "monochrome": true
     },
     {
       "id": "rne",
@@ -52,6 +68,14 @@
       "height": 73
     },
     {
+      "id": "capicare",
+      "name": "CAPICARE+",
+      "ribbonAsset": "/assets/hero-marks/capicare-wordmark.webp",
+      "width": 330,
+      "height": 90,
+      "monochrome": true
+    },
+    {
       "id": "cnci",
       "name": "Centre National du Cinema et de l'Image",
       "asset": "/assets/partners/clean/cnci.png",
@@ -68,6 +92,14 @@
       "height": 93
     },
     {
+      "id": "touzi",
+      "name": "TOUZI",
+      "ribbonAsset": "/assets/hero-marks/touzi-wordmark.svg",
+      "width": 410,
+      "height": 158,
+      "monochrome": true
+    },
+    {
       "id": "iecd-tunisie",
       "name": "IECD Tunisie",
       "asset": "/assets/partners/clean/iecd-tunisie.png",
@@ -82,6 +114,14 @@
       "ribbonAsset": "/assets/partners/ribbons/spauz.webp",
       "width": 480,
       "height": 193
+    },
+    {
+      "id": "dija",
+      "name": "DIJA",
+      "ribbonAsset": "/assets/hero-marks/dija-wordmark.webp",
+      "width": 348,
+      "height": 184,
+      "monochrome": true
     },
     {
       "id": "hm",

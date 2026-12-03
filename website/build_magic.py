@@ -91,15 +91,17 @@ def card(key):
  return f'<article class="work-card" data-category="{p["category"]}"><button class="work-open" data-project="{key}" aria-label="Explorer le concept {p["title"]}"><span class="work-image">{img(album[0])}</span><span class="work-caption"><strong>{p["title"]}</strong><span>{p["label"]}</span><span class="work-arrow">{icon("up")}</span></span></button><p class="work-concept">Concept fictif · {len(album)} images</p>{note}<div class="work-alternates">{alternates}</div></article>'
 def partners():
  logos=json.loads((ROOT/'website/PARTNER-OPTIONS.json').read_text(encoding='utf-8'))['partners']
+ midpoint=(len(logos)+1)//2
  rows=[]
- for index,subset in enumerate([logos[:6],logos[6:]]):
+ for index,subset in enumerate([logos[:midpoint],logos[midpoint:]]):
   groups=[]
   for duplicate in [False,True]:
    items=[]
    for partner in subset:
     name='' if duplicate else escape(partner['name'],quote=True)
     tall=' partner-logo--tall' if partner['id'] in ['hm','iecd-tunisie','pharmacie-centrale-tunisie','cnci'] else ''
-    items.append(f'<li class="partner-logo{tall}" data-partner="{partner["id"]}"><img src="{partner["ribbonAsset"]}" alt="{name}" width="{partner["width"]}" height="{partner["height"]}" loading="lazy" decoding="async"></li>')
+    monochrome=' partner-logo--monochrome' if partner.get('monochrome') else ''
+    items.append(f'<li class="partner-logo{tall}{monochrome}" data-partner="{partner["id"]}"><img src="{partner["ribbonAsset"]}" alt="{name}" width="{partner["width"]}" height="{partner["height"]}" loading="lazy" decoding="async"></li>')
    hidden=' aria-hidden="true"' if duplicate else ''
    groups.append(f'<ul class="partner-logo-group"{hidden}>'+''.join(items)+'</ul>')
   reverse=' partner-row--reverse' if index else ''
